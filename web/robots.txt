@@ -1,0 +1,13 @@
+# robots.txt for 나만의 네컷 웹사이트
+# 모든 검색 엔진 크롤러 허용
+
+User-agent: *
+Allow: /
+
+# Sitemap 위치
+Sitemap: https://wordccub.com/sitemap.xml
+
+# 크롤링 제외할 디렉토리나 파일이 있다면 아래에 추가
+# Disallow: /private/
+# Disallow: /admin/
+

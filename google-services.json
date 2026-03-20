@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "186841278986",
+    "project_id": "my-4cut-service",
+    "storage_bucket": "my-4cut-service.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:186841278986:android:33da5a5ec6bc429612cdf3",
+        "android_client_info": {
+          "package_name": "com.chanscompany.my4cutapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1Wxtgm2Lpgaa2rqwn7i4NGHNAxxuFFOI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
